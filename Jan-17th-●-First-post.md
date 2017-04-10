@@ -1,5 +1,3 @@
-# First post, January 17th
-
 I was inspired by [@MitchellB90's card](https://discussions.udacity.com/t/good-luck-card-app/210362) and [@driesketels.art's post](https://discussions.udacity.com/t/what-makes-a-good-app-great-lets-share-thoughts/210652) about what makes a good app great and his words:
 
 > Would a doctor or psychologist recommend the app because they actually believe it's good for you?    Most apps are rather addictive and not particularly good for your mental health your brains or whatever. For example: There's no psychologist in the world that would recommend a 4 hours/day Facebook treatment for their patients. Yet Facebook is one of the most used apps in the world.
