@@ -6,4 +6,4 @@ During the last 3 months I documented all my progress on Udacity's forum. The fo
 
 Some of the links may not work after April 12th.
 
-![](https://github.com/anna-wro/takecare/raw/master/screenshots/new_layout.png)
+![](https://github.com/anna-wro/needahug/raw/master/screenshots/screens-update.png)
